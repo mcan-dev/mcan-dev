@@ -45,6 +45,3 @@ Computer Engineering student focused on software & systems engineering for defen
 
 <img src="https://streak-stats.demolab.com?user=mcan-dev&theme=tokyonight" />
 
-## GitHub Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=mcan-dev&theme=tokyonight&no-frame=true&margin-w=6&row=1" />
