@@ -5,10 +5,6 @@ Computer Engineering student focused on software & systems engineering for defen
 - Software Test & Verification Intern @ Simsoft (Simulation Systems Group)
 - Former Software Intern @ VakıfBank
 
-## Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/mustafacan-unal)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mustafacanunal25@gmail.com)
 
 ## Tech Stack
 
